@@ -1,0 +1,137 @@
+{
+  "panel": {
+    "skus": 100,
+    "days": 374,
+    "first": "2010-12-01",
+    "last": "2011-12-09"
+  },
+  "horizon": 28,
+  "folds": 6,
+  "models": {
+    "seasonal_naive": {
+      "pooled": {
+        "model": "seasonal_naive",
+        "rows": 16800,
+        "mae": 62.077,
+        "wape": 1.1206,
+        "bias": -0.1027
+      },
+      "per_fold_wape": [
+        1.2387,
+        1.194,
+        1.236,
+        1.2227,
+        1.0658,
+        0.9674
+      ],
+      "mean_fold_wape": 1.1541
+    },
+    "naive_last": {
+      "pooled": {
+        "model": "naive_last",
+        "rows": 16800,
+        "mae": 69.545,
+        "wape": 1.2554,
+        "bias": -0.0867
+      },
+      "per_fold_wape": [
+        1.3213,
+        1.4085,
+        1.3717,
+        1.2468,
+        1.2544,
+        1.1041
+      ],
+      "mean_fold_wape": 1.2845
+    },
+    "ma7": {
+      "pooled": {
+        "model": "ma7",
+        "rows": 16800,
+        "mae": 58.559,
+        "wape": 1.0571,
+        "bias": -0.0984
+      },
+      "per_fold_wape": [
+        1.1574,
+        1.1466,
+        1.1524,
+        1.0852,
+        1.0069,
+        0.9473
+      ],
+      "mean_fold_wape": 1.0826
+    },
+    "ma28": {
+      "pooled": {
+        "model": "ma28",
+        "rows": 16800,
+        "mae": 55.573,
+        "wape": 1.0032,
+        "bias": -0.1285
+      },
+      "per_fold_wape": [
+        1.0996,
+        1.0648,
+        1.0992,
+        0.9983,
+        0.9551,
+        0.9243
+      ],
+      "mean_fold_wape": 1.0235
+    },
+    "hist_gradient_boosting": {
+      "pooled": {
+        "model": "hist_gradient_boosting",
+        "rows": 16800,
+        "mae": 51.962,
+        "wape": 0.938,
+        "bias": -0.2049
+      },
+      "per_fold_wape": [
+        1.0955,
+        0.9871,
+        0.9954,
+        0.9102,
+        0.8893,
+        0.8732
+      ],
+      "mean_fold_wape": 0.9584
+    }
+  },
+  "weekly": {
+    "weeks": 54,
+    "horizon": 4,
+    "folds": 6,
+    "models": {
+      "seasonal_naive": {
+        "model": "seasonal_naive",
+        "rows": 2400,
+        "mae": 281.31,
+        "wape": 0.7259,
+        "bias": -0.1763
+      },
+      "ma4": {
+        "model": "ma4",
+        "rows": 2400,
+        "mae": 231.404,
+        "wape": 0.5971,
+        "bias": -0.1358
+      },
+      "ma8": {
+        "model": "ma8",
+        "rows": 2400,
+        "mae": 227.64,
+        "wape": 0.5874,
+        "bias": -0.1732
+      },
+      "hist_gradient_boosting": {
+        "model": "hist_gradient_boosting",
+        "rows": 2400,
+        "mae": 227.738,
+        "wape": 0.5877,
+        "bias": -0.3476
+      }
+    }
+  }
+}
