@@ -1,5 +1,7 @@
 # Retail demand forecasting on a real retailer's invoices
 
+**Built by Fahmy Waleed** · [LinkedIn](https://www.linkedin.com/in/fahmy-waleed/) · [GitHub](https://github.com/Fahm12)
+
 A wholesale buyer has to decide every week how much of each product to reorder. This repo takes a year of one retailer's real invoices and asks one question: does a model beat the simple rules a buyer would use by hand, and by how much?
 
 At the daily level it does: **WAPE 0.938 against 1.003 for the best simple rule, 6.5% less error.** At the weekly level a plain 8-week average is as good as the model (0.5874 against 0.5877). That second number is in this README because it is the honest answer, and because knowing which baseline you cannot beat is part of the job.
